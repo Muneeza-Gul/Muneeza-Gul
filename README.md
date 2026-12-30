@@ -71,10 +71,14 @@ An informational website developed using HTML and CSS.
 - Software Development
 - Problem Solving
 - GUI Development with Qt
+## 🤝 Connect With Me
 
-🤝 Let's Connect
+I'm always interested in learning, collaborating, and connecting with fellow developers.
 
-- GitHub: "Muneeza-Gul" (https://github.com/Muneeza-Gul)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeza-gul-1b1954435/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muneeza-Gul)
+
 
 ---
 
